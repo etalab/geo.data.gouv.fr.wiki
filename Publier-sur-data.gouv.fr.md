@@ -1,3 +1,5 @@
+Actualisation en cours...
+----------------
 ## Pré-requis applicables aux données
 
 Afin que vos données puissent être intégrées à data.gouv.fr via la passerelle, il faut qu'elles disposent de métadonnées et que celles-ci remplissent tous les critères suivants :
