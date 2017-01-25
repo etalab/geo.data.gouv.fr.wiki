@@ -65,7 +65,7 @@ _______
     * cliquez sur le bouton [Consulter les catalogues](https://inspire.data.gouv.fr/services/by-protocol/csw) ;
     * puis cliquez sur `Synchroniser` en regard de votre service.
 
-    ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/Inspire_v2_moissonage_catalogue.png "Moissonnages du catalogue")
+    ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_moissonage_catalogue.png "Moissonnages du catalogue")
 
 3. Vérifier le moissonnage
 
@@ -77,7 +77,7 @@ _______
     * `Donnée ouverte = Oui` : limite l'affichage aux données ouvertes dont la licence est reconnue par data.gouv.fr. Exemples de licences non reconnues par data.gouv.fr : la licence engagée et la licence associée du Grand-Lyon
     * `Publié sur data.gouv.fr = Oui` : identifie les métadonnées moissonnées par la passerelle et déjà publiées sur data.gouv.fr
 
-    ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_recherche_jeux_de_données.png "Recherche jeux de données")
+    ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_recherche_jeux_de_donn%C3%A9es.png "Recherche jeux de données")
 
     Si une donnée semble ne pas être disponible, revérifier les [prérequis](#pré-requis-applicables-aux-données) puis [contacter l'équipe data.gouv.fr](mailto:inspire@data.gouv.fr?subject=Problème de moissonnage d'un CSW (Isogeo)&cc=projets@isogeo.fr).
 
