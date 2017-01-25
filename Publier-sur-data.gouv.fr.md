@@ -101,7 +101,7 @@ ______
 
     Dans la liste, choisir le catalogue correspondant au flux que vous avez référencé précédemment.
 
-    ![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogue_source_2.png "Choisir parmi les catalogues sources référencés")
+    ![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogues_sources_2.png "Choisir parmi les catalogues sources référencés")
 
 5. Choisir les producteurs à associer à ce catalogue
 
@@ -133,7 +133,7 @@ ______
 
     Les données qui ne vérifient pas les prérequis et qui ne sont pas issues de producteurs associés à votre organisme n'apparaissent pas dans cette page.
 
-    ![Passerelle INSPIRE - Open Data (7)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_aperçu_organization.png "Aperçu de l'organisation")
+    ![Passerelle INSPIRE - Open Data (7)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_aperc%CC%A7u_organisation.png "Aperçu de l'organisation")
 
 7. Publier des données sur data.gouv.fr
 
