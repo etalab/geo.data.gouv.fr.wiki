@@ -61,15 +61,15 @@ _______
 2. Lancer le moissonnage de son catalogue
 
     Une fois votre flux CSW référencé par l'équipe de data.gouv.fr, il faut lancer le moissonnage. Pour cela :
-    * [se rendre sur la page des flux](https://inspire.data.gouv.fr/services/by-protocol/csw)
-    * cliquez sur le bouton [Consulter les catalogues](https://inspire.data.gouv.fr/services/by-protocol/csw) ;
-    * puis cliquez sur `Synchroniser` en regard de votre service.
+    * [se rendre sur liste des catalogues](https://inspire.data.gouv.fr/catalogs/)
+    * cliquez sur votre catalogue ;
+    * puis dans la section `Moissonnage du catalogue` cliquez sur `Synchroniser`.
 
     ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_moissonage_catalogue.png "Moissonnages du catalogue")
 
 3. Vérifier le moissonnage
 
-    Une fois la synchronisation terminée (actualiser la page au bout de quelques minutes selon le nombre de métadonnées à moissonner), ouvrir la page détaillée du service.
+    Une fois la synchronisation terminée (actualiser la page au bout de quelques minutes selon le nombre de métadonnées à moissonner), il est possible d'effectuer une recherche.
 
     Plusieurs filtres facilitent la consultation des métadonnées moissonnées :
     * `Disponibilité = Oui` : limite l'affichage aux métadonnées dont les données sont accessibles (cf. [prérequis](#pré-requis-applicables-aux-données))
