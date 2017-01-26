@@ -1,14 +1,12 @@
-Actualisation en cours...
-----------------
 # Sommaire
-1.[Pré-requis applicables aux données](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#pr%C3%A9-requis-applicables-aux-donn%C3%A9es)
-2.[Utilisation pas à pas](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#utilisation-pas-%C3%A0-pas)
-3.[Compte et organisation sur data.gouv.fr](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#compte-et-organisation-sur-datagouvfr)
-4.[Référencement et moissonnage du flux CSW](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#r%C3%A9f%C3%A9rencement-et-moissonnage-du-flux-csw)
-5.[Gestion de vos organisations](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#gestion-de-vos-organisations)
-6.[Ajouter des catalogues source à l'organisation](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#ajouter-des-catalogues-source-%C3%A0-lorganisation)
-7.[Associer des producteurs au catalogue]()
-8.[Publier sur data.gouv.fr]()
+- [Pré-requis applicables aux données](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#pr%C3%A9-requis-applicables-aux-donn%C3%A9es)
+- [Utilisation pas à pas](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#utilisation-pas-%C3%A0-pas)
+- [Compte et organisation sur data.gouv.fr](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#compte-et-organisation-sur-datagouvfr)
+- [Référencement et moissonnage du flux CSW](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#r%C3%A9f%C3%A9rencement-et-moissonnage-du-flux-csw)
+- [Gestion de vos organisations](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#gestion-de-vos-organisations)
+- [Ajouter des catalogues source à l'organisation](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#ajouter-des-catalogues-source-%C3%A0-lorganisation)
+- [Associer des producteurs au catalogue](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#associer-des-producteurs-au-catalogue)
+- [Publier sur data.gouv.fr](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#publier-sur-datagouvfr)
 
 
 ## Pré-requis applicables aux données
@@ -142,14 +140,13 @@ ______
 
 ![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_jeux_de_donn%C3%A9es.png "Jeux de données d'une organisation")
 
-    * cliquez sur "Publier des données"
+* cliquez sur "Publier des données"
 
-Le premier cadre au haut de la page dresse un état des lieux des données publiables au sens de data.gouv.fr :
-
+Le premier cadre au haut de la page dresse un état des lieux des données publiables au sens de data.gouv.fr: 
     - les données déjà publiées et accessibles sur data.gouv.fr ;
     - les données en attente de publication : les données vérifiant les [prérequis](#pré-requis-applicables-aux-données), issues de producteurs associés à votre organisme et qui n'ont pas encore été publiées (elles sont en attente d'une action de votre part).
 
-    Les données qui ne vérifient pas les prérequis et qui ne sont pas issues de producteurs associés à votre organisme n'apparaissent pas dans cette page.
+Les données qui ne vérifient pas les prérequis et qui ne sont pas issues de producteurs associés à votre organisme n'apparaissent pas dans cette page.
 
 ![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_donn%C3%A9es_en_attente_de_publication.png "Données en attente de publication")
 
@@ -160,4 +157,4 @@ Le premier cadre au haut de la page dresse un état des lieux des données publi
     * une fois la sélection effectuée, cliquer sur "Publier les données sélectionnées" ;
     * le bouton "Actualiser les données" permettra de rafraichir les données et de s'assure que la publication s'est bien passée
 
-    ![Passerelle INSPIRE - Open Data (7)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_publication_en_cours.png "Publication des données sur le portail data.gouv.fr")
+![Passerelle INSPIRE - Open Data (7)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_publication_en_cours.png "Publication des données sur le portail data.gouv.fr")
