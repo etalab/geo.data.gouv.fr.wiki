@@ -83,9 +83,9 @@ _______
 
 ______
 
-### Associer des producteurs à votre organisation
+### Gestion de vos organisations
 
-1. Aller sur https://inspire.data.gouv.fr/
+1. Aller sur https://inspire.data.gouv.fr/ et cliquer sur `Publier des données`
 
     ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_home.png "Page d'accueil de la passerelle")
 
@@ -97,19 +97,20 @@ ______
 
     ![Passerelle INSPIRE - Open Data (3)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_vos_organisations.png "Choisir parmi ses organisations")
 
-4. Associer le catalogue moissonné
+______
 
-    Dans la liste, choisir le catalogue correspondant au flux que vous avez référencé précédemment.
+### Ajouter des catalogues source à l'organisation
+
+    Cliquer sur le bouton "Ajouter des catalogues" puis, dans la liste, ajouter le ou les catalogues correspondant aux flux que vous avez référencé précédemment.
 
     ![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogues_sources_2.png "Choisir parmi les catalogues sources référencés")
 
-5. Choisir les producteurs à associer à ce catalogue
+______
 
-    Il s'agit de faire correspondre les contacts renseignés dans la métadonnée et le producteur identifié de la donnée. Par exemple, l'administrateur d'une IDG pourra indiquer à quels ayant-droits correspondent quelles données :
+### Associer des producteurs au catalogue
 
-    - dans la liste des organisations associées à votre compte, cliquez sur le nom de l'organisation à configurer ;
-    - vérifiez que votre organisation est associée au bon catalogue. Si ce n'est pas le cas, cliquez sur le bouton "Modifier" et sélectionner le catalogue que vous avez demandé de référencer précédemment ;
-    - cliquez sur le bouton "Associer des producteurs" et sélectionner les producteurs pour lesquels vous assumerez la publication des métadonnées.
+    Il s'agit de faire correspondre les contacts renseignés dans la métadonnée et le producteur identifié de la donnée. Par exemple, l'administrateur d'une IDG pourra indiquer à quels ayant-droits correspondent quelles données : 
+    - cliquez sur "Associer des producteurs" et sélectionner les producteurs pour lesquels vous assumerez la publication des métadonnées.
 
     ![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_associer_producteurs.png "Choisir parmi les producteurs à associer")
 
