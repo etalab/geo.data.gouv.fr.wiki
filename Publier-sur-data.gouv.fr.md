@@ -1,5 +1,16 @@
 Actualisation en cours...
 ----------------
+# Sommaire
+1.[Pré-requis applicables aux données](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#pr%C3%A9-requis-applicables-aux-donn%C3%A9es)
+2.[Utilisation pas à pas](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#utilisation-pas-%C3%A0-pas)
+3.[Compte et organisation sur data.gouv.fr](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#compte-et-organisation-sur-datagouvfr)
+4.[Référencement et moissonnage du flux CSW](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#r%C3%A9f%C3%A9rencement-et-moissonnage-du-flux-csw)
+5.[Gestion de vos organisations](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#gestion-de-vos-organisations)
+6.[Ajouter des catalogues source à l'organisation](https://github.com/sgmap/inspire-next/wiki/Publier-sur-data.gouv.fr/_edit#ajouter-des-catalogues-source-%C3%A0-lorganisation)
+7.[Associer des producteurs au catalogue]()
+8.[Publier sur data.gouv.fr]()
+
+
 ## Pré-requis applicables aux données
 
 Afin que vos données puissent être intégrées à data.gouv.fr via la passerelle, il faut qu'elles disposent de métadonnées et que celles-ci remplissent tous les critères suivants :
