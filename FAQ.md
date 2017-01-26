@@ -14,9 +14,10 @@ Les 3 plateformes sont __techniquement indépendantes__.
 * [inspire.data.gouv.fr](https://inspire.data.gouv.fr) référence les données géographiques librement téléchargeables et propose des outils facilitant leur découverte et leur réutilisation.
 * [data.gouv.fr](https://www.data.gouv.fr) référence les données ouvertes (Open Data) et leurs réutilisations.
 
-Néanmoins les données présentes sur le [Géocatalogue](http://www.geocatalogue.fr/) sont moissonnées par [inspire.data.gouv.fr](https://inspire.data.gouv.fr) et ces dernières peuvent être publiées dans certains cas sur [data.gouv.fr](https://www.data.gouv.fr), via un outil semi-automatisé : la __passerelle Inspire__.
+Néanmoins les données présentes sur le [Géocatalogue](http://www.geocatalogue.fr/) sont moissonnées par [inspire.data.gouv.fr](https://inspire.data.gouv.fr) et ces dernières peuvent être publiées dans certains cas sur [data.gouv.fr](https://www.data.gouv.fr), via un outil semi-automatisé : 
 
-_Une illustration serait bienvenue._
+![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_home.png "Page d'accueil de la passerelle")
+
 
 #### Comment puis-je référencer mon catalogue sur [inspire.data.gouv.fr](https://inspire.data.gouv.fr) ?
 
