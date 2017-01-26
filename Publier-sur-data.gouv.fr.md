@@ -113,7 +113,7 @@ ______
 1. Accéder à la [page de votre organisation](#gestion_organisations)
     - cliquer sur le bouton "Ajouter des catalogues" puis, dans la liste, ajouter le ou les catalogues correspondant aux flux que vous avez référencé précédemment.
 
-![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogues_source.png "Choisir parmi les catalogues sources référencés")
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogues_sources.png "Choisir parmi les catalogues sources référencés")
 
 ______
 
