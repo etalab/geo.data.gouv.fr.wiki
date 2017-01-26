@@ -83,7 +83,7 @@ _______
 
 ______
 
-### Gestion de vos organisations
+### <a name="gestion_organisations"></a>Gestion de vos organisations
 
 1. Aller sur https://inspire.data.gouv.fr/ et cliquer sur `Publier des données`
 
@@ -101,49 +101,52 @@ ______
 
 ### Ajouter des catalogues source à l'organisation
 
-    Cliquer sur le bouton "Ajouter des catalogues" puis, dans la liste, ajouter le ou les catalogues correspondant aux flux que vous avez référencé précédemment.
+1. Accéder à la [page de votre organisation](#gestion_organisations)
+    - cliquer sur le bouton "Ajouter des catalogues" puis, dans la liste, ajouter le ou les catalogues correspondant aux flux que vous avez référencé précédemment.
 
-    ![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogues_sources_2.png "Choisir parmi les catalogues sources référencés")
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogues_sources_2.png "Choisir parmi les catalogues sources référencés")
 
 ______
 
 ### Associer des producteurs au catalogue
 
-    Il s'agit de faire correspondre les contacts renseignés dans la métadonnée et le producteur identifié de la donnée. Par exemple, l'administrateur d'une IDG pourra indiquer à quels ayant-droits correspondent quelles données : 
-    - cliquez sur "Associer des producteurs" et sélectionner les producteurs pour lesquels vous assumerez la publication des métadonnées.
+Il s'agit de faire correspondre les contacts renseignés dans la métadonnée et le producteur identifié de la donnée. Par exemple, l'administrateur d'une IDG pourra indiquer à quels ayant-droits correspondent quelles données : 
 
-    ![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_associer_producteurs.png "Choisir parmi les producteurs à associer")
+1. Accéder à la [page de votre organisation](#gestion_organisations)
 
-    Lors de cette dernière étape, vous ne devez pas sélectionner des producteurs dont vous n'avez pas la responsabilité. En effet, une fois que vous aurez associé un producteur à votre organisation aucune autre organisation ne pourra l'associer à son propre compte. Vous ne devez donc pas associer à votre organisation des producteurs dont la politique de publication doit être assurer indépendamment de la vôtre.
+    * cliquez sur "Associer des producteurs"
+    * ajouter les producteurs pour lesquels vous assumerez la publication des métadonnées.
 
-    Typiquement, n'associez pas l'IGN, le BRGM, l'INSEE ou d'autres producteurs de données de ce type si vous ne faites pas partie de ces organismes. Par contre, il peut être très pertinent qu'un EPCI prenne en charge la publication des données pour le compte de ses communes.
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_associer_producteurs.png "Choisir parmi les producteurs à associer")
+
+Lors de cette dernière étape, vous ne devez pas sélectionner des producteurs dont vous n'avez pas la responsabilité. En effet, une fois que vous aurez associé un producteur à votre organisation aucune autre organisation ne pourra l'associer à son propre compte. Vous ne devez donc pas associer à votre organisation des producteurs dont la politique de publication doit être assurer indépendamment de la vôtre.
+
+Typiquement, n'associez pas l'IGN, le BRGM, l'INSEE ou d'autres producteurs de données de ce type si vous ne faites pas partie de ces organismes. Par contre, il peut être très pertinent qu'un EPCI prenne en charge la publication des données pour le compte de ses communes.
 
 ______
 
 ### Publier sur data.gouv.fr
 
-6. Accéder à la page de votre organisation
+1. Accéder à la [page de votre organisation](#gestion_organisations)
 
-    * rendez vous sur la page de votre organisation dans la passerelle : [Sélection de l'organisation](https://inspire.data.gouv.fr/account/organizations) ;
-    * dans la liste des organisations associées à votre compte, cliquez sur le nom de l'organisation associée au catalogue dont vous voulez publier des données.
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_jeux_de_donn%C3%A9es.png "Jeux de données d'une organisation")
 
-    Le premier cadre au haut de la page dresse un état des lieux des données publiables au sens de data.gouv.fr :
+    * cliquez sur "Publier des données"
+
+Le premier cadre au haut de la page dresse un état des lieux des données publiables au sens de data.gouv.fr :
 
     - les données déjà publiées et accessibles sur data.gouv.fr ;
     - les données en attente de publication : les données vérifiant les [prérequis](#pré-requis-applicables-aux-données), issues de producteurs associés à votre organisme et qui n'ont pas encore été publiées (elles sont en attente d'une action de votre part).
 
     Les données qui ne vérifient pas les prérequis et qui ne sont pas issues de producteurs associés à votre organisme n'apparaissent pas dans cette page.
 
-    ![Passerelle INSPIRE - Open Data (7)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_aperc%CC%A7u_organisation.png "Aperçu de l'organisation")
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_donn%C3%A9es_en_attente_de_publication.png "Données en attente de publication")
 
-7. Publier des données sur data.gouv.fr
+2. Publier des données
 
-    * depuis la page précédente, cliquez sur le bouton "Publier des données" ;
-    * le premier cadre en haut de la page identifie l'ensemble des données en attente d'être publiées. Cliquez sur le lien "Publier" d'un jeu de données particulier ou sur le bouton "Publier toutes les données" pour publier ces données sur data.gouv.fr
-
-    3 statuts sont possibles :
-    * `Données attente de publication`, les nouvelles données recensées qui attendent une action de votre part ;
-    * `Données en mode privé`, visibles uniquement par les membres de votre organisation ;
-    * `Données publiées`, visibles publiquement sur data.gouv.fr.
+    * sélectionner les données que vous souhaitez publié en cochant la case ;
+    * ou sélectionner toutes les données en attente en cliquant sur le bouton "Tout sélectionner" ;
+    * une fois la sélection effectuée, cliquer sur "Publier les données sélectionnées" ;
+    * le bouton "Actualiser les données" permettra de rafraichir les données et de s'assure que la publication s'est bien passée
 
     ![Passerelle INSPIRE - Open Data (7)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_publication_en_cours.png "Publication des données sur le portail data.gouv.fr")
