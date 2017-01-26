@@ -113,13 +113,15 @@ ______
 1. Accéder à la [page de votre organisation](#gestion_organisations)
     - cliquer sur le bouton "Ajouter des catalogues" puis, dans la liste, ajouter le ou les catalogues correspondant aux flux que vous avez référencé précédemment.
 
-![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogues_sources_2.png "Choisir parmi les catalogues sources référencés")
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_ajouter_catalogues_source.png "Choisir parmi les catalogues sources référencés")
 
 ______
 
 ### Associer des producteurs au catalogue
 
-Il s'agit de faire correspondre les contacts renseignés dans la métadonnée et le producteur identifié de la donnée. Par exemple, l'administrateur d'une IDG pourra indiquer à quels ayant-droits correspondent quelles données : 
+Il s'agit de faire correspondre les contacts renseignés dans la métadonnée et le producteur identifié de la donnée. Par exemple, l'administrateur d'une IDG pourra indiquer à quels ayant-droits correspondent quelles données :
+
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_producteurs.png "Aperçu des producteurs associés")
 
 1. Accéder à la [page de votre organisation](#gestion_organisations)
 
