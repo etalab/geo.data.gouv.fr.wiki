@@ -86,7 +86,7 @@ _______
     * `Donnée ouverte = Oui` : limite l'affichage aux données ouvertes dont la licence est reconnue par data.gouv.fr. Exemples de licences non reconnues par data.gouv.fr : la licence engagée et la licence associée du Grand-Lyon
     * `Publié sur data.gouv.fr = Oui` : identifie les métadonnées moissonnées par la passerelle et déjà publiées sur data.gouv.fr
 
-    ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_recherche_jeux_de_donn%C3%A9es.png "Recherche jeux de données")
+    ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_recherche_jeux_de_donnees.png "Recherche jeux de données")
 
     Si une donnée semble ne pas être disponible, revérifier les [prérequis](#pré-requis-applicables-aux-données) puis [contacter l'équipe data.gouv.fr](mailto:inspire@data.gouv.fr?subject=Problème de moissonnage d'un CSW (Isogeo)&cc=projets@isogeo.fr).
 
@@ -140,7 +140,7 @@ ______
 
 1. Accéder à la [page de votre organisation](#gestion_organisations)
 
-![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_jeux_de_donn%C3%A9es.png "Jeux de données d'une organisation")
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_jeux_de_donnees.png "Jeux de données d'une organisation")
 
 * cliquez sur "Publier des données"
 
@@ -150,7 +150,7 @@ Le premier cadre au haut de la page dresse un état des lieux des données publi
 
 Les données qui ne vérifient pas les prérequis et qui ne sont pas issues de producteurs associés à votre organisme n'apparaissent pas dans cette page.
 
-![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_donn%C3%A9es_en_attente_de_publication.png "Données en attente de publication")
+![Passerelle INSPIRE - Open Data (4)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_donnees_en_attente_de_publication.png "Données en attente de publication")
 
 2. Publier des données
 
