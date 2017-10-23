@@ -65,7 +65,7 @@ _______
 
 1. Demander à ce que votre flux CSW soit référencé
 
-    Pour référencer le flux CSW de votre catalogue, écrivez à [inspire@data.gouv.fr](mailto:inspire@data.gouv.fr?subject=Ajout d'un service CSW pour diffusion synchronisée sur data.gouv.fr&cc=projets@isogeo.fr) en indiquant votre compte data.gouv.fr, votre / vos organisation(s) et bien sûr le(s) flux concerné(s).
+    Pour référencer le flux CSW de votre catalogue, écrivez à [inspire@data.gouv.fr](mailto:inspire@data.gouv.fr?subject=Ajout d'un service CSW pour diffusion synchronisée sur data.gouv.fr) en indiquant votre compte data.gouv.fr, votre / vos organisation(s) et bien sûr le(s) flux concerné(s).
 
 2. Lancer le moissonnage de son catalogue
 
@@ -88,7 +88,7 @@ _______
 
     ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_recherche_jeux_de_donnees.png "Recherche jeux de données")
 
-    Si une donnée semble ne pas être disponible, revérifier les [prérequis](#pré-requis-applicables-aux-données) puis [contacter l'équipe data.gouv.fr](mailto:inspire@data.gouv.fr?subject=Problème de moissonnage d'un CSW (Isogeo)&cc=projets@isogeo.fr).
+    Si une donnée semble ne pas être disponible, revérifier les [prérequis](#pré-requis-applicables-aux-données) puis [contacter l'équipe data.gouv.fr](mailto:inspire@data.gouv.fr?subject=Problème de moissonnage d'un CSW).
 
 ______
 
