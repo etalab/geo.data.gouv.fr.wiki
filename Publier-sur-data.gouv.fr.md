@@ -18,9 +18,9 @@ Afin que vos données puissent être intégrées à data.gouv.fr via la passerel
 * être présentes dans un catalogue librement accessible via CSW ;
 * contenir au moins un lien de téléchargement opérationnel.
 
-Remarque : le premier critère n'est pas toujours requis. En effet, si les métadonnées pointent vers une licence reconnue comme ouverte la passerelle passera outre ce critère.
+Remarque : le premier critère n'est pas toujours requis. En effet, si les métadonnées pointent vers une licence reconnue comme ouverte, geo.data.gouv.fr passera outre ce critère.
 
-Les liens de téléchargement reconnus par la passerelle sont :
+Les liens de téléchargement reconnus sont :
 
 * lien vers un service WFS ;
 * lien vers des fichiers de données vecteur aux formats GeoJSON, Shapefile, MapInfo MIF/MID, MapInfo TAB et GML ;
@@ -30,7 +30,7 @@ Les liens vers des fichiers PDF ne sont pas reconnus comme des liens vers des do
 
 ## Utilisation pas à pas
 
-Pour publier des métadonnées via la passerelle Inspire vous devez suivre les étapes suivantes :
+Pour publier des métadonnées via geo.data.gouv.fr vous devez suivre les étapes suivantes :
 
 1. Vérifiez que vous disposez d'un compte sur data.gouv.fr et qu'il est associé à une organisation référencée ;
 2. Référencez votre flux CSW et vérifiez que le moissonnage est opérationnel ;
@@ -43,7 +43,7 @@ ________
 
 ### Compte et organisation sur data.gouv.fr
 
-Pour publier des données via la passerelle, vous devez disposer d'un compte compte individuel sur data.gouv.fr et de l'associer à une organisation.
+Pour publier des données via geo.data.gouv.fr, vous devez disposer d'un compte compte individuel sur data.gouv.fr et de l'associer à une organisation.
 
 1. Créer un compte sur data.gouv.fr.fr
 
@@ -65,7 +65,7 @@ _______
 
 1. Demander à ce que votre flux CSW soit référencé
 
-    Pour référencer le flux CSW de votre catalogue, écrivez à [inspire@data.gouv.fr](mailto:inspire@data.gouv.fr) en indiquant votre compte data.gouv.fr, votre / vos organisation(s) et bien sûr le(s) flux concerné(s).
+    Pour référencer le flux CSW de votre catalogue, écrivez à [contact@geo.data.gouv.fr](mailto:contact@geo.data.gouv.fr) en indiquant votre compte data.gouv.fr, votre / vos organisation(s) et bien sûr le(s) flux concerné(s).
 
 2. Lancer le moissonnage de son catalogue
 
@@ -84,25 +84,21 @@ _______
     * `Disponibilité = Oui` : limite l'affichage aux métadonnées dont les données sont accessibles (cf. [prérequis](#pré-requis-applicables-aux-données))
     * `Type de résultat = Jeu de données ou Jeu de données (non géographiques)` : en choisissant 'Jeu de données', seules les métadonnées publiées à l'origine en ISO 19139 sont affichées ; en choisissant 'Jeu de données (non géographiques)', seules les métadonnées publiées à l'origine en Dublin Core sont affichées
     * `Donnée ouverte = Oui` : limite l'affichage aux données ouvertes dont la licence est reconnue par data.gouv.fr. Exemples de licences non reconnues par data.gouv.fr : la licence engagée et la licence associée du Grand-Lyon
-    * `Publié sur data.gouv.fr = Oui` : identifie les métadonnées moissonnées par la passerelle et déjà publiées sur data.gouv.fr
+    * `Publié sur data.gouv.fr = Oui` : identifie les métadonnées moissonnées par geo.data.gouv.fr et déjà publiées sur data.gouv.fr
 
     ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_recherche_jeux_de_donnees.png "Recherche jeux de données")
 
-    Si une donnée semble ne pas être disponible, revérifier les [prérequis](#pré-requis-applicables-aux-données) puis [contacter l'équipe data.gouv.fr](mailto:inspire@data.gouv.fr).
+    Si une donnée semble ne pas être disponible, revérifier les [prérequis](#pré-requis-applicables-aux-données) puis [contacter l'équipe data.gouv.fr](mailto:contact@geo.data.gouv.fr).
 
 ______
 
 ### <a name="gestion_organisations"></a>Gestion de vos organisations
 
-1. Aller sur https://inspire.data.gouv.fr/ et cliquer sur `Publier des données`
+1. Aller sur https://geo.data.gouv.fr/ et cliquer sur `Publier des données`
 
     ![Passerelle INSPIRE - Open Data (1)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_home.png "Page d'accueil de la passerelle")
 
-2. Autoriser la passerelle à utiliser le compte data.gouv.fr
-
-    ![Passerelle INSPIRE - Open Data (2)](https://github.com/sgmap/inspire-next/blob/master/public/img/annex_bridge_INSPIRE_DataGouv_2_oauth.png "Lier son compte data.gouv.fr")
-
-3. Choisir l'organisation à configurer
+2. Choisir l'organisation à configurer
 
     ![Passerelle INSPIRE - Open Data (3)](https://github.com/sgmap/inspire-next/blob/master/public/img/Inspire_v2_vos_organisations.png "Choisir parmi ses organisations")
 
